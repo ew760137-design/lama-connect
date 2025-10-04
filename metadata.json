@@ -1,0 +1,5 @@
+{
+  "name": "Lama Connect",
+  "description": "A third-party application, in partnership with Uganda Telecom, for purchasing unlimited data plans on the UTL network. Includes payment integration for MTN and Airtel and a simulated admin dashboard for managing funds.",
+  "requestFramePermissions": []
+}
